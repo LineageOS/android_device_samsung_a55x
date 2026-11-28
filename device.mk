@@ -165,6 +165,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service.teegris
 
+# GNSS
+PRODUCT_PACKAGES += \
+    android.hardware.gnss-service.samsung
+
 # Graphics
 PRODUCT_PACKAGES += \
     android.hardware.composer.hwc3-service.slsi \
