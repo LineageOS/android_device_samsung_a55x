@@ -1,0 +1,11 @@
+--- a/smali/com/android/euicc/util/DeviceInfo.smali
++++ b/smali/com/android/euicc/util/DeviceInfo.smali
+@@ -790,7 +790,7 @@
+     move-result v3
+
+     .line 31
+-    if-ne v0, v1, :cond_0
++    goto :cond_4
+
+     .line 32
+     .line 33
