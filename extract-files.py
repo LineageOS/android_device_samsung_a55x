@@ -36,6 +36,8 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'product/priv-app/EuiccGoogle/EuiccGoogle.apk': blob_fixup()
+        .apktool_patch('blob-patches/EuiccGoogle.patch'),
     'vendor/etc/media_codecs_performance_c2.xml': blob_fixup()
         .regex_replace('.*sec\\.(.|\n)*D', '    </D'),
     'vendor/bin/hw/gps.sh': blob_fixup()
