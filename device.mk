@@ -146,7 +146,8 @@ PRODUCT_PACKAGES += \
 
 # eUICC
 PRODUCT_PACKAGES += \
-    SamsungEsimSwitcher
+    SamsungEsimSwitcher \
+    SamsungEuicc
 
 # Fingerprint
 PRODUCT_PACKAGES += \
