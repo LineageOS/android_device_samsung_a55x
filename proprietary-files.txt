@@ -163,6 +163,10 @@ vendor/lib64/vendor.samsung_slsi.hardware.enn_aidl-V1-ndk.so
 vendor/firmware/OD_V3.4.10_11_17_QVGA_ROSE_ENN_BGRA.nnc
 vendor/firmware/OD_V3.5.3_06_12_VGA_ROSE_ENN_BGRA.nnc
 
+# eUICC - from aston - CPH2585_16.0.5.1301
+product/etc/permissions/EuiccGoogle_grant_permissions_list.xml:product/etc/permissions/privapp-permissions-euiccgoogle.xml|b89de191f6e2f89ae0ecc78c81b47cb2fe94cfe5
+product/priv-app/EuiccGoogle/EuiccGoogle.apk|bdc87e5eec2ef611a27457d291cb9dd87e8ca135|c4270266507bde7a441b7b2c2d19ba363b5046ff
+
 # Fingerprint - Dependencies
 vendor/lib64/libegis_fp_normal_sensor_test.so
 vendor/lib64/libsfp_sensor.so
