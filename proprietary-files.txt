@@ -253,28 +253,19 @@ recovery/lib/firmware/sgpu/vangogh_lite_unified_evt0.bin:vendor_ramdisk/lib/firm
 recovery/lib/firmware/sgpu/vangogh_lite_unified_evt0.bin:vendor_ramdisk/lib/firmware/sgpu/vangogh_lite_unified_evt0_e.bin|0c82d839993799403ac6e0790e2e5beb0db1d12f
 
 # RIL
-vendor/bin/hw/rild
-vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_34.xml
-vendor/etc/vintf/manifest/vendor.samsung.hardware.sehradio_manifest_2_34.xml
 vendor/lib64/libVendorSemDataProps.so
 vendor/lib64/libVendorSemTelephonyProps.so
-vendor/lib64/libril_sem.so
 vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME
 vendor/lib64/libsecril-client.so
 vendor/lib64/libsemnativecarrierfeature.so
 vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.bridge-V1-ndk.so
 vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.data-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.messaging-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so
 
 # RIL - Init
 vendor/etc/init/init.baseband.rc
 vendor/etc/init/init.vendor.onebinary.rc
 vendor/etc/init/init.vendor.rilcommon.rc
 vendor/etc/init/vendor.samsung.rilchip.slsi.rc
-vendor/etc/init/vendor.samsung.rild.rc
 
 # RIL - Miscellaneous
 vendor/etc/locale/plmn_delta_eng.bin
